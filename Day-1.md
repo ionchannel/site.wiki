@@ -24,7 +24,7 @@
 
 12. Each website has a head and a body.
 
-13. An example of a start tag is <html> and the end tag would be </html>.
+13. An example of a start tag is < html > and the end tag would be < /html >.
 
 
 
