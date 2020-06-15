@@ -5,3 +5,5 @@
 2. Github Account: ionchannel@gmail
 
 3. Create a Github Repository and Wiki
+
+4. Don't ever put a space in the name of a file or folder.
