@@ -19,3 +19,4 @@ External - links to another file
 - edit each file separately (index, contact, about)
 - centering your text
 - making animated backgrounds
+- interactive maps
