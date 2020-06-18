@@ -2,6 +2,11 @@
 
 1. Review of Day 3 and Wiki Show and Tell
 2. Quiz
+
+## Review
+
+***
+the `<img>` tag has no end tag.
 ### Inline vs Internal vs External
 Inline - within the `<html> </html>` tag
 
