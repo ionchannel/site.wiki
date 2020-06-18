@@ -8,3 +8,6 @@ Inline - within the `<html> </html>` tag
 Internal - within the `<style> </style> tag
 
 External - links to another file
+
+## Website
+- Making your webpages unique
