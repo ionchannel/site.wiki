@@ -1,0 +1,10 @@
+# Day 4
+
+1. Review of Day 3 and Wiki Show and Tell
+2. Quiz
+### Inline vs Internal vs External
+Inline - within the `<html> </html>` tag
+
+Internal - within the `<style> </style> tag
+
+External - links to another file
