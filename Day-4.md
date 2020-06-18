@@ -12,3 +12,5 @@ External - links to another file
 ## Website
 - Making your webpages unique
 - edit each file separately (index, contact, about)
+- centering your text
+- making animated backgrounds
