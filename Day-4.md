@@ -21,5 +21,6 @@ External - links to another file
 - centering your text
 - making animated backgrounds
 - using embeds (such as youtube videos or google maps)
+- using w3schools to create different elements on your website
 
 
