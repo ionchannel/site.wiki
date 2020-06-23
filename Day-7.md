@@ -1,0 +1,28 @@
+# Day 7
+
+## JavaScript Review
+
+***
+
+
+1. Javascript only works within a browser using the `<script> </script>` tag.
+2. Javascript is the programming language of the web.
+### List of data types
+- String
+```
+name = "Sebastian" // a string variable
+age = "13" // also a string
+```
+- Integer
+```
+myage = 13; // this is an integer, a whole number (can also be negative)
+pi = 3.14159265358979 ... // a float; a fractional number
+```
+- Boolean
+```
+IsOld = false; // boolean data type
+cars = [`bmw, ford, gmc']; // collection data type is called an array
+alert(cars[0]); // this will return "bmw"
+```
+
+- 
