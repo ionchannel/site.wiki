@@ -25,4 +25,15 @@ cars = [`bmw, ford, gmc']; // collection data type is called an array
 alert(cars[0]); // this will return "bmw"
 ```
 
-- 
+- Conditionals
+```
+x = 5
+if(x > 0){
+     console.log("greater");
+} else if (x < 0) {
+     console.log("less");
+} else {
+     console.log("0");
+}
+```
+5. Math in Javascript follows order of operations - BEDMAS - **B**rackets **E**xponents **D**ivision & **M**ultiplication, **A**ddition & **S**ubtraction
