@@ -37,3 +37,13 @@ if(x > 0){
 }
 ```
 5. Math in Javascript follows order of operations - BEDMAS - **B**rackets **E**xponents **D**ivision & **M**ultiplication, **A**ddition & **S**ubtraction
+
+Common Math and Comparison Operators
+- greater than = >
+- less than = <
+## = vs ==
+= assigns a value to a variable
+== checks for equality
+!= checks for inequality
+
+The four operations: +, -, *, and /.
