@@ -50,3 +50,21 @@ Common Math and Comparison Operators
 
 
 The four operations: +, -, *, and /.
+
+## Search Bar
+
+Use this code to make the search bar: 
+```
+            <button class="inputbox" onclick="myfunction()">Submit</button>
+            <input class="inputbox" id="myinput">
+```
+Use this javascript to make it interactive:
+```
+        <script>
+            function myfunction() {
+                myinput = document.getElementById("myinput");
+                alert(myinput.value);
+                myinput.value = "";   
+            }
+        </script> 
+```
